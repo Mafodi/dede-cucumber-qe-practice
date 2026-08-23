@@ -12,7 +12,6 @@ import java.util.logging.Logger;
 public class IOSDriverManager {
 
     private static Logger logger = Logger.getLogger(IOSDriverManager.class.getName());
-
     public static IOSDriver iOSDriver;
 
     public IOSDriver getIOSDriver() throws MalformedURLException {

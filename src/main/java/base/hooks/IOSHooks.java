@@ -1,4 +1,4 @@
-package hooks;
+package base.hooks;
 
 import drivermanagers.IOSDriverManager;
 import io.appium.java_client.ios.IOSDriver;
