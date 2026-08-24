@@ -6,7 +6,6 @@ import io.appium.java_client.remote.AutomationName;
 
 import java.net.MalformedURLException;
 import java.net.URL;
-import java.sql.DriverManager;
 import java.util.logging.Logger;
 
 public class IOSDriverManager {

@@ -1,4 +1,4 @@
-package base.hooks;
+package hooks;
 
 import drivermanagers.AndroidDriverManager;
 import io.cucumber.java.Before;
